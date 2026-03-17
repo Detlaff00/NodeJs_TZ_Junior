@@ -1,0 +1,8 @@
+node_modules
+/dist
+.env
+.env.test
+.prisma
+npm-debug.log*
+.npm-cache
+coverage
